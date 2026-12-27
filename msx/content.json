@@ -1,0 +1,17 @@
+{
+  "type": "pages",
+  "headline": "Tivy",
+  "action": "link:http://tv.tivy.it/tv/",
+  "pages": [
+    {
+      "items": [
+        {
+          "type": "button",
+          "layout": "4,2,4,1",
+          "label": "Apri Tivy",
+          "action": "link:http://tv.tivy.it/tv/"
+        }
+      ]
+    }
+  ]
+}

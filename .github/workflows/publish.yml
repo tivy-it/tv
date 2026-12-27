@@ -60,6 +60,8 @@ jobs:
           <a href="/tv/">Tivy</a>
           HTML
           cp "$site/index.html" "$site/404.html"
+          # Media Station X, an app for Samsung and other TVs, opens Tivy from here (ADR 0132).
+          cp -r msx "$site/msx"
 
       - uses: actions/upload-pages-artifact@v3
         if: steps.version.outputs.publish == 'true'

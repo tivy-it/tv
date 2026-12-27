@@ -1,0 +1,6 @@
+{
+  "name": "Tivy",
+  "version": "1.0.0",
+  "parameter": "content:http://tv.tivy.it/msx/content.json",
+  "welcome": "none"
+}
